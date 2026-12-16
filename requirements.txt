@@ -1,0 +1,9 @@
+streamlit>=1.52
+opencv-python-headless>=4.8
+numpy>=1.24
+Pillow>=10.0
+# his Random Forest pipeline: the pickle was written by scikit-learn 1.6.1 and
+# has to be loaded by the same minor version, or the trees can decode wrong.
+scikit-learn==1.6.1
+scikit-image>=0.22
+joblib>=1.3

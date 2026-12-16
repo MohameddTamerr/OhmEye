@@ -1,0 +1,89 @@
+{
+  "image": "test.png",
+  "golden": "golden.png",
+  "size": [
+    1200,
+    860
+  ],
+  "mm_per_px": 0.07,
+  "note": "synthetic board pair; defects injected before the test render was rotated 1.1 deg, scaled 1.025 and shifted, so boxes are in test-image pixels",
+  "defects": [
+    {
+      "id": "G1",
+      "class": "solder bridge",
+      "bbox": [
+        623,
+        702,
+        58,
+        40
+      ],
+      "critical": true
+    },
+    {
+      "id": "G2",
+      "class": "missing component",
+      "bbox": [
+        671,
+        276,
+        108,
+        61
+      ],
+      "critical": true
+    },
+    {
+      "id": "G3",
+      "class": "tombstone",
+      "bbox": [
+        403,
+        452,
+        136,
+        66
+      ],
+      "critical": true
+    },
+    {
+      "id": "G4",
+      "class": "insufficient solder",
+      "bbox": [
+        527,
+        639,
+        38,
+        38
+      ],
+      "critical": false
+    },
+    {
+      "id": "G5",
+      "class": "wrong polarity",
+      "bbox": [
+        924,
+        449,
+        99,
+        53
+      ],
+      "critical": true
+    },
+    {
+      "id": "G6",
+      "class": "scratch",
+      "bbox": [
+        255,
+        541,
+        128,
+        37
+      ],
+      "critical": false
+    },
+    {
+      "id": "G7",
+      "class": "excess solder",
+      "bbox": [
+        144,
+        293,
+        56,
+        48
+      ],
+      "critical": false
+    }
+  ]
+}

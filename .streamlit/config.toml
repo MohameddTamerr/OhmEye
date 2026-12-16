@@ -1,0 +1,22 @@
+[theme]
+base = "dark"
+primaryColor = "#236247"
+backgroundColor = "#101211"
+secondaryBackgroundColor = "#1D221F"
+textColor = "#EAF0EB"
+borderColor = "#66746B"
+linkColor = "#A6D9BE"
+redTextColor = "#FFAAA1"
+redBackgroundColor = "#361F20"
+greenTextColor = "#A6E3BF"
+greenBackgroundColor = "#142E24"
+showWidgetBorder = true
+baseRadius = "6px"
+
+[server]
+headless = true
+fileWatcherType = "none"
+runOnSave = false
+
+[browser]
+gatherUsageStats = false

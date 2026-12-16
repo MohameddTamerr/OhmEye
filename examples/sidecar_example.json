@@ -1,0 +1,4 @@
+{
+  "_note": "Per-finding classes from a model or a reviewer, keyed by finding id. This file was written from the synthetic ground truth to show the wiring, not produced by a model.",
+  "F02": {"class": "tombstone", "confidence": 0.92}
+}
